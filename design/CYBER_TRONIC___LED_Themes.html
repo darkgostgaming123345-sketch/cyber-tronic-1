@@ -1,0 +1,350 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LED Themes — CYBER TRONIC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5dabedca4b325da3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B7F000',
+        'on-accent': '#111111',
+        'muted': '#858585',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#111111',
+        'light-on-primary': '#F7F7F3',
+        'light-secondary': '#F7F7F3',
+        'light-on-secondary': '#111111',
+        'light-surface': '#F7F7F3',
+        'light-on-surface': '#111111',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EEEEEA',
+        'light-surface-container-high': '#E5E5E0',
+        'light-outline': '#D4D4CE',
+        'light-outline-variant': '#E5E5E0',
+        'light-on-surface-variant': '#555552',
+        'dark-primary': '#F7F7F3',
+        'dark-on-primary': '#111111',
+        'dark-secondary': '#1A1A1A',
+        'dark-on-secondary': '#F7F7F3',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F7F7F3',
+        'dark-surface-container-low': '#191919',
+        'dark-surface-container': '#222222',
+        'dark-surface-container-high': '#2C2C2C',
+        'dark-outline': '#333333',
+        'dark-outline-variant': '#262626',
+        'dark-on-surface-variant': '#A3A39E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <!-- Shared Public Header -->
+  <header class="sticky top-0 z-40 border-b border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-7 h-7 rounded bg-light-primary dark:bg-dark-primary flex items-center justify-center">
+          <span class="w-2.5 h-2.5 rounded-sm bg-accent"></span>
+        </span>
+        <span class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">CYBER TRONIC</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#home" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Home</a>
+        <a href="#themes" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface border-b-2 border-accent py-1" data-design-text-token="label-lg">Themes</a>
+        <a href="#effects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Effects</a>
+        <a href="#shop" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Shop</a>
+        <a href="#circle-divider" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Circle Divider</a>
+        <a href="#controllers" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Controllers</a>
+        <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Projects</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+        <a href="#shop" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+          <span class="inline-flex items-center justify-center min-w-[20px] h-[20px] px-1 rounded-full bg-accent text-on-accent font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+    <!-- Page Title + Search -->
+    <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg" data-design-text-token="headline-lg">LED Themes &amp; Pattern Layouts</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          Calibrated Square, Radial, 3/4 Arc, and Circular LED patterns for 31x12 (2 feet) and 19x6 (1 foot) installations.
+        </p>
+      </div>
+
+      <div class="w-full lg:w-80">
+        <label class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-muted absolute left-3.5 pointer-events-none">search</span>
+          <input type="search" placeholder="Search patterns, 31x12, radial..." class="w-full pl-10 pr-gutter-md py-gutter-sm min-h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low text-body-md placeholder:text-muted focus:border-light-primary dark:focus:border-accent focus:ring-0">
+        </label>
+      </div>
+    </section>
+
+    <!-- Dimension & Category Filter Bar -->
+    <section class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+      <!-- Shape Tabs -->
+      <div role="tablist" aria-label="Pattern shapes" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container self-start">
+        <button role="tab" aria-selected="true" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg" data-design-text-token="label-lg">All Shapes</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg">Square</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg">Radial</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg">3/4 Arc</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg">Circular</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-lg" data-design-text-token="label-lg">Custom</button>
+      </div>
+
+      <!-- Collection Filter -->
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-mono text-mono-md" data-design-text-token="mono-md">31x12 · 2feet</span>
+        <span class="px-gutter-md py-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low font-mono text-mono-md" data-design-text-token="mono-md">19x6 · 1feet</span>
+        <span class="px-gutter-md py-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low font-label text-label-sm" data-design-text-token="label-sm">Popular</span>
+        <span class="px-gutter-md py-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low font-label text-label-sm" data-design-text-token="label-sm">New Designs</span>
+      </div>
+    </section>
+
+    <!-- Group 1: 31X12 2feet (Faithful to Reference Image 3) -->
+    <section class="flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-mono text-mono-md font-semibold" data-design-text-token="mono-md">31X12 · 2feet</span>
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Standard 2-Foot Series</h2>
+        </div>
+        <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">372 Pixels</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <!-- Square 31x12 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">SQUARE</span>
+            <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm" data-design-text-token="label-sm">Popular</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary p-3 flex flex-col justify-between">
+            <div class="grid grid-cols-12 gap-1">
+              <span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span>
+            </div>
+            <div class="grid grid-cols-12 gap-1">
+              <span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span>
+            </div>
+            <div class="grid grid-cols-12 gap-1">
+              <span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-on-surface"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span>
+            </div>
+            <div class="grid grid-cols-12 gap-1">
+              <span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-accent"></span><span class="h-3 rounded-sm bg-dark-surface-container"></span><span class="h-3 rounded-sm bg-accent"></span>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Columns 1–31 × Rows 1–12 matrix grid with floral &amp; wave symmetry.</p>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">.LED / .BIN</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Download Pattern</button>
+          </footer>
+        </article>
+
+        <!-- Radial 31x12 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">RADIAL</span>
+            <span class="px-2 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-sm" data-design-text-token="label-sm">New Design</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary flex items-center justify-center">
+            <svg viewBox="0 0 140 90" class="w-36 h-24">
+              <circle cx="70" cy="45" r="34" fill="none" stroke="#B7F000" stroke-width="3" stroke-dasharray="3 6"></circle>
+              <circle cx="70" cy="45" r="24" fill="none" stroke="#F7F7F3" stroke-width="2.5" stroke-dasharray="3 5"></circle>
+              <circle cx="70" cy="45" r="14" fill="none" stroke="#B7F000" stroke-width="2.5" stroke-dasharray="2 4"></circle>
+              <circle cx="70" cy="45" r="3" fill="#F7F7F3"></circle>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">360° concentric ring layout with 31 radial arms and 12 nodes per arm.</p>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">.LED / .BIN</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Download Pattern</button>
+          </footer>
+        </article>
+
+        <!-- 3/4 Arc 31x12 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">3/4 ARC</span>
+            <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm" data-design-text-token="label-sm">Popular</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary flex items-center justify-center">
+            <svg viewBox="0 0 140 90" class="w-36 h-24">
+              <path d="M 32 68 A 42 42 0 1 1 108 68" fill="none" stroke="#B7F000" stroke-width="3.5" stroke-dasharray="3 6" stroke-linecap="round"></path>
+              <path d="M 42 64 A 30 30 0 1 1 98 64" fill="none" stroke="#F7F7F3" stroke-width="2.5" stroke-dasharray="3 5" stroke-linecap="round"></path>
+              <path d="M 52 60 A 19 19 0 1 1 88 60" fill="none" stroke="#B7F000" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">270° arch geometry designed for entrance canopies and stage backdrops.</p>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">.LED / .BIN</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Download Pattern</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Group 2: 19X6 1feet (Faithful to Reference Image 3) -->
+    <section class="flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-mono text-mono-md font-semibold" data-design-text-token="mono-md">19X6 · 1feet</span>
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Compact 1-Foot Series</h2>
+        </div>
+        <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">114 Pixels</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">SQUARE 19x6</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">1ft Grid</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary p-3 grid grid-cols-10 gap-1 items-center">
+            <span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-dark-on-surface"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-dark-on-surface"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-accent"></span>
+            <span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-dark-on-surface"></span><span class="h-4 rounded-sm bg-dark-on-surface"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span><span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-accent"></span><span class="h-4 rounded-sm bg-dark-surface-container"></span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Columns 1–19 × Rows 1–6 chevron matrix for compact signboards.</p>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">.LED / .BIN</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Download Pattern</button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">3/4 ARC 19x6</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">1ft Arc</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary flex items-center justify-center">
+            <svg viewBox="0 0 120 80" class="w-32 h-24">
+              <path d="M 30 60 A 32 32 0 1 1 90 60" fill="none" stroke="#B7F000" stroke-width="3" stroke-dasharray="3 6" stroke-linecap="round"></path>
+              <path d="M 42 56 A 20 20 0 1 1 78 56" fill="none" stroke="#F7F7F3" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">19-spoke 3/4 arc with 6-pixel depth for compact decorative frames.</p>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">.LED / .BIN</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Download Pattern</button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">RADIAL 19x6</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Custom LED</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary flex items-center justify-center">
+            <svg viewBox="0 0 120 80" class="w-32 h-24">
+              <circle cx="60" cy="40" r="28" fill="none" stroke="#B7F000" stroke-width="2.5" stroke-dasharray="3 6"></circle>
+              <circle cx="60" cy="40" r="16" fill="none" stroke="#F7F7F3" stroke-width="2" stroke-dasharray="2 5"></circle>
+              <circle cx="60" cy="40" r="3" fill="#B7F000"></circle>
+            </svg>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">19-spoke full circular radial layout with low power draw.</p>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">.LED / .BIN</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Download Pattern</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Public Footer -->
+  <footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low mt-section">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 CYBER TRONIC. All rights reserved.</p>
+      <p class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">Powered by Lakbima DigitalOcean Lakbima Pixel Studio</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('theme-toggle')?.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+  </script>
+
+
+</body></html>

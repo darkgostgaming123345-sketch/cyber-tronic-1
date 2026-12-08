@@ -1,0 +1,347 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circle Divider — CYBER TRONIC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5dabedca4b325da3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B7F000',
+        'on-accent': '#111111',
+        'muted': '#858585',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#111111',
+        'light-on-primary': '#F7F7F3',
+        'light-secondary': '#F7F7F3',
+        'light-on-secondary': '#111111',
+        'light-surface': '#F7F7F3',
+        'light-on-surface': '#111111',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EEEEEA',
+        'light-surface-container-high': '#E5E5E0',
+        'light-outline': '#D4D4CE',
+        'light-outline-variant': '#E5E5E0',
+        'light-on-surface-variant': '#555552',
+        'dark-primary': '#F7F7F3',
+        'dark-on-primary': '#111111',
+        'dark-secondary': '#1A1A1A',
+        'dark-on-secondary': '#F7F7F3',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F7F7F3',
+        'dark-surface-container-low': '#191919',
+        'dark-surface-container': '#222222',
+        'dark-surface-container-high': '#2C2C2C',
+        'dark-outline': '#333333',
+        'dark-outline-variant': '#262626',
+        'dark-on-surface-variant': '#A3A39E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <!-- Shared Public Header -->
+  <header class="sticky top-0 z-40 border-b border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-7 h-7 rounded bg-light-primary dark:bg-dark-primary flex items-center justify-center">
+          <span class="w-2.5 h-2.5 rounded-sm bg-accent"></span>
+        </span>
+        <span class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">CYBER TRONIC</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#home" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Home</a>
+        <a href="#themes" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Themes</a>
+        <a href="#effects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Effects</a>
+        <a href="#shop" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Shop</a>
+        <a href="#circle-divider" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface border-b-2 border-accent py-1" data-design-text-token="label-lg">Circle Divider</a>
+        <a href="#controllers" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Controllers</a>
+        <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Projects</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+        <a href="#shop" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+          <span class="inline-flex items-center justify-center min-w-[20px] h-[20px] px-1 rounded-full bg-accent text-on-accent font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div>
+        <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg" data-design-text-token="headline-lg">Circle Divider</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Precision radial &amp; 3/4 arc template generator for LED spoke and matrix fabrication.</p>
+      </div>
+      <span id="readout" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+        16 parts drawn · 18.0° each · gap 72°
+      </span>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Controls Panel (4 cols) -->
+      <section class="lg:col-span-4 flex flex-col gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <label for="parts-range" class="font-label text-label-lg" data-design-text-token="label-lg">Number of parts to draw</label>
+            <span id="parts-val" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">16</span>
+          </div>
+          <input id="parts-range" type="range" min="2" max="48" value="16" class="w-full accent-[#111111] dark:accent-[#B7F000]">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <label for="gap-range" class="font-label text-label-lg" data-design-text-token="label-lg">Gap angle</label>
+            <span id="gap-val" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">72°</span>
+          </div>
+          <input id="gap-range" type="range" min="0" max="240" value="72" class="w-full accent-[#111111] dark:accent-[#B7F000]">
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Number from</span>
+          <select id="direction-select" class="w-full rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-body-md py-2 px-3 focus:border-light-primary dark:focus:border-accent focus:ring-0">
+            <option value="ltr">Left end → right end</option>
+            <option value="rtl">Right end → left end</option>
+          </select>
+        </label>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <label for="start-range" class="font-label text-label-lg" data-design-text-token="label-lg">Start angle</label>
+            <span id="start-val" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">90°</span>
+          </div>
+          <input id="start-range" type="range" min="0" max="359" value="90" class="w-full accent-[#111111] dark:accent-[#B7F000]">
+        </div>
+
+        <!-- Toggles -->
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="toggle-numbers" type="checkbox" checked class="rounded border-light-outline text-light-primary focus:ring-0">
+            <span class="font-body text-body-md" data-design-text-token="body-md">Numbers</span>
+          </label>
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="toggle-angles" type="checkbox" class="rounded border-light-outline text-light-primary focus:ring-0">
+            <span class="font-body text-body-md" data-design-text-token="body-md">Angles</span>
+          </label>
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="toggle-center" type="checkbox" checked class="rounded border-light-outline text-light-primary focus:ring-0">
+            <span class="font-body text-body-md" data-design-text-token="body-md">Center dot</span>
+          </label>
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="toggle-border" type="checkbox" class="rounded border-light-outline text-light-primary focus:ring-0">
+            <span class="font-body text-body-md" data-design-text-token="body-md">Add Border</span>
+          </label>
+        </div>
+
+        <p class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">
+          Click any sector in the preview to disable or re-enable it. Drag arc endpoints or adjust sliders to re-divide automatically.
+        </p>
+
+        <!-- Export & Reset Actions -->
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-2 px-3 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-lg transition-colors" data-design-text-token="label-lg">Download PNG</button>
+            <button type="button" class="py-2 px-3 rounded-full bg-accent text-on-accent hover:opacity-90 font-label text-label-lg transition-opacity" data-design-text-token="label-lg">Download SVG</button>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-2 px-3 rounded-full border border-light-outline dark:border-dark-outline hover:border-light-primary dark:hover:border-accent font-label text-label-lg transition-colors" data-design-text-token="label-lg">Download PDF</button>
+            <button id="reset-btn" type="button" class="py-2 px-3 rounded-full border border-light-outline dark:border-dark-outline hover:border-light-primary dark:hover:border-accent font-label text-label-lg transition-colors" data-design-text-token="label-lg">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Interactive Circle Preview (8 cols) -->
+      <section class="lg:col-span-8 flex flex-col items-center justify-center p-gutter-xl rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low min-h-[540px]">
+        <div class="w-full max-w-[460px] aspect-square bg-light-surface-container-low rounded-md border border-light-outline-variant p-4 flex items-center justify-center">
+          <svg id="circle-svg" viewBox="0 0 400 400" class="w-full h-full"></svg>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Shared Public Footer -->
+  <footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low mt-section">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 CYBER TRONIC. All rights reserved.</p>
+      <p class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">Powered by Lakbima DigitalOcean Lakbima Pixel Studio</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('theme-toggle')?.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+
+    const svg = document.getElementById('circle-svg');
+    const partsInput = document.getElementById('parts-range');
+    const gapInput = document.getElementById('gap-range');
+    const startInput = document.getElementById('start-range');
+    const dirSelect = document.getElementById('direction-select');
+    const showNumbers = document.getElementById('toggle-numbers');
+    const showAngles = document.getElementById('toggle-angles');
+    const showCenter = document.getElementById('toggle-center');
+    const showBorder = document.getElementById('toggle-border');
+    const disabledSectors = new Set();
+
+    function renderCircle() {
+      const parts = Number(partsInput.value);
+      const gap = Number(gapInput.value);
+      const startDeg = Number(startInput.value);
+      const step = (360 - gap) / parts;
+      const cx = 200, cy = 200, r = 165;
+
+      document.getElementById('parts-val').textContent = parts;
+      document.getElementById('gap-val').textContent = gap + '°';
+      document.getElementById('start-val').textContent = startDeg + '°';
+      document.getElementById('readout').textContent = `${parts} parts drawn · ${step.toFixed(1)}° each · gap ${gap}°`;
+
+      let html = '';
+      if (showBorder.checked) {
+        html += `<rect x="8" y="8" width="384" height="384" fill="none" stroke="#111111" stroke-width="2" rx="8"/>`;
+      }
+
+      const startOffset = startDeg + gap / 2;
+      for (let i = 0; i < parts; i++) {
+        const a1 = (startOffset + i * step) * Math.PI / 180;
+        const a2 = (startOffset + (i + 1) * step) * Math.PI / 180;
+        const x1 = cx + r * Math.cos(a1);
+        const y1 = cy + r * Math.sin(a1);
+        const x2 = cx + r * Math.cos(a2);
+        const y2 = cy + r * Math.sin(a2);
+        const largeArc = step > 180 ? 1 : 0;
+        const isDisabled = disabledSectors.has(i);
+        const fill = isDisabled ? '#EEEEEA' : '#FFFFFF';
+        const opacity = isDisabled ? '0.45' : '1';
+
+        html += `<path data-sector="${i}" d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 ${largeArc} 1 ${x2} ${y2} Z" fill="${fill}" fill-opacity="${opacity}" stroke="#111111" stroke-width="1.5" class="cursor-pointer"/>`;
+
+        const mid = (a1 + a2) / 2;
+        const labelR = r * 0.72;
+        const lx = cx + labelR * Math.cos(mid);
+        const ly = cy + labelR * Math.sin(mid);
+        const num = dirSelect.value === 'ltr' ? i + 1 : parts - i;
+        if (showNumbers.checked && !isDisabled) {
+          html += `<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="central" font-family="Red Hat Mono, monospace" font-size="12" fill="#111111">${num}</text>`;
+        }
+        if (showAngles.checked && !isDisabled) {
+          const ar = r * 0.45;
+          html += `<text x="${cx + ar * Math.cos(mid)}" y="${cy + ar * Math.sin(mid)}" text-anchor="middle" dominant-baseline="central" font-family="Red Hat Mono, monospace" font-size="9" fill="#555552">${step.toFixed(0)}°</text>`;
+        }
+      }
+
+      // Draggable arc endpoint handles
+      const endA1 = startOffset * Math.PI / 180;
+      const endA2 = (startOffset + parts * step) * Math.PI / 180;
+      html += `<circle cx="${cx + r * Math.cos(endA1)}" cy="${cy + r * Math.sin(endA1)}" r="6" fill="#B7F000" stroke="#111111" stroke-width="2"/>`;
+      html += `<circle cx="${cx + r * Math.cos(endA2)}" cy="${cy + r * Math.sin(endA2)}" r="6" fill="#B7F000" stroke="#111111" stroke-width="2"/>`;
+
+      if (showCenter.checked) {
+        html += `<circle cx="${cx}" cy="${cy}" r="5" fill="#111111" stroke="#FFFFFF" stroke-width="2"/>`;
+      }
+
+      svg.innerHTML = html;
+      svg.querySelectorAll('[data-sector]').forEach(el => {
+        el.addEventListener('click', () => {
+          const idx = Number(el.getAttribute('data-sector'));
+          if (disabledSectors.has(idx)) disabledSectors.delete(idx);
+          else disabledSectors.add(idx);
+          renderCircle();
+        });
+      });
+    }
+
+    [partsInput, gapInput, startInput, dirSelect, showNumbers, showAngles, showCenter, showBorder].forEach(el => {
+      el.addEventListener('input', renderCircle);
+      el.addEventListener('change', renderCircle);
+    });
+    document.getElementById('reset-btn')?.addEventListener('click', () => {
+      partsInput.value = 16;
+      gapInput.value = 72;
+      startInput.value = 90;
+      disabledSectors.clear();
+      renderCircle();
+    });
+    renderCircle();
+  </script>
+
+
+</body></html>

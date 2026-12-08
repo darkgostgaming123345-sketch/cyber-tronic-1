@@ -1,0 +1,481 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER TRONIC — Precision LED &amp; Creative Technology</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5dabedca4b325da3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B7F000',
+        'on-accent': '#111111',
+        'muted': '#858585',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#111111',
+        'light-on-primary': '#F7F7F3',
+        'light-secondary': '#F7F7F3',
+        'light-on-secondary': '#111111',
+        'light-surface': '#F7F7F3',
+        'light-on-surface': '#111111',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EEEEEA',
+        'light-surface-container-high': '#E5E5E0',
+        'light-outline': '#D4D4CE',
+        'light-outline-variant': '#E5E5E0',
+        'light-on-surface-variant': '#555552',
+        'dark-primary': '#F7F7F3',
+        'dark-on-primary': '#111111',
+        'dark-secondary': '#1A1A1A',
+        'dark-on-secondary': '#F7F7F3',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F7F7F3',
+        'dark-surface-container-low': '#191919',
+        'dark-surface-container': '#222222',
+        'dark-surface-container-high': '#2C2C2C',
+        'dark-outline': '#333333',
+        'dark-outline-variant': '#262626',
+        'dark-on-surface-variant': '#A3A39E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <!-- Shared Public Header -->
+  <header class="sticky top-0 z-40 border-b border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-7 h-7 rounded bg-light-primary dark:bg-dark-primary flex items-center justify-center">
+          <span class="w-2.5 h-2.5 rounded-sm bg-accent"></span>
+        </span>
+        <span class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">CYBER TRONIC</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#top" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface border-b-2 border-accent py-1" data-design-text-token="label-lg">Home</a>
+        <a href="#themes" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Themes</a>
+        <a href="#effects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Effects</a>
+        <a href="#shop" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Shop</a>
+        <a href="#tools" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Circle Divider</a>
+        <a href="#tools" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Controllers</a>
+        <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Projects</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+
+        <a href="#shop" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Cart</span>
+          <span class="inline-flex items-center justify-center min-w-[20px] h-[20px] px-1 rounded-full bg-accent text-on-accent font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-section">
+
+    <!-- Hero Banner (CMS Editable) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+        <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-sm py-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <span class="w-2 h-2 rounded-full bg-accent"></span>
+          <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">Sri Lanka · Architectural &amp; Event LED</span>
+        </div>
+
+        <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+          Precision LED systems built for modern installations.
+        </h1>
+
+        <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          From custom 31x12 radial matrix patterns and WiFi controllers to WS2812B hardware stocked in Colombo—everything your lighting project needs in one connected studio.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="#shop" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-accent text-on-accent hover:opacity-90 transition-opacity">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Shop LED Hardware</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#themes" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Browse Themes</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="rounded-lg border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIKCYZGwgmXBHHQD8pP4cRk8JrQhinQyDAoz6Ttuor6gnXe6gdXAu2EkGlkZ87SIYEb8pSLJesQd7Q-yaYTgxGkXm0Gg9x-xjoa2tCI7AhQZE7OkCy61m4u1JPKD2ehDM4kebrydN2XG_OPVXkLLID2KfW0t_Qw0U1iJ3_qiZ_j7tOjNhsVrJRqqIFfVOBTAjv7oNcnihGRd5CaWz2JMLwZ-jOPiH1_1ms5tnzOZIAzFilH8KEwD85wrI" alt="Minimalist architectural LED matrix installation on off-white plaster wall" class="w-full aspect-[16/10] object-cover rounded-md" data-stitch-original-src="fc12cbbdb468cb87===../../images/hero_led_studio.jpg">
+          <div class="flex items-center justify-between px-gutter-sm pt-gutter-sm pb-gutter-xs">
+            <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">Active Banner · CMS Slot 01</span>
+            <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">Colombo Studio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Platform Modules (From Reference Navigation Hub) -->
+    <section id="tools" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Engineering &amp; Control Suite</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Every tool from our hardware ecosystem, redesigned for speed and clarity.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+        <a href="#themes" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:border-light-primary dark:hover:border-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">grid_on</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Themes Library</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Square, Radial, and 3/4 Arc layouts in 31x12 (2ft) and 19x6 (1ft).</p>
+          </div>
+        </a>
+
+        <a href="#effects" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:border-light-primary dark:hover:border-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">animation</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Effects Library</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Animated pixel effects with dimension presets and instant downloads.</p>
+          </div>
+        </a>
+
+        <a href="#shop" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:border-light-primary dark:hover:border-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">storefront</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Electronics Shop</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">WS2812B matrices, strips, pixel strings, and power supplies in LKR.</p>
+          </div>
+        </a>
+
+        <a href="#tools" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:border-light-primary dark:hover:border-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">pie_chart</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Circle Divider</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Interactive arc and sector geometry tool with PNG, SVG, and PDF export.</p>
+          </div>
+        </a>
+
+        <a href="#tools" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:border-light-primary dark:hover:border-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">wifi</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">WiFi Controller</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Configure wireless LED nodes, SSID credentials, and pixel universes.</p>
+          </div>
+        </a>
+
+        <a href="#tools" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:border-light-primary dark:hover:border-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface dark:text-dark-on-surface" aria-hidden="true">sd_card</span>
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+          </div>
+          <div>
+            <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">SD Card Controller</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Manage offline `.led` and `.cfg` playback files with instant preview.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Themes Preview -->
+    <section id="themes" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Featured LED Themes</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Ready-to-flash patterns calibrated for 31x12 (2ft) and 19x6 (1ft) displays.</p>
+        </div>
+        <a href="#themes" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface underline underline-offset-4 hover:text-accent transition-colors" data-design-text-token="label-lg">View all themes</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-accent text-on-accent font-mono text-label-sm" data-design-text-token="label-sm">31x12 · 2ft</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">SQUARE</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary p-3 grid grid-cols-12 gap-1 items-center">
+            <span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span>
+            <span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span>
+            <span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span>
+            <span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-dark-surface-container"></span><span class="h-2.5 rounded-sm bg-accent"></span><span class="h-2.5 rounded-sm bg-accent"></span>
+          </div>
+          <h3 class="font-headline text-title-lg" data-design-text-token="title-lg">Lotus Grid 31x12</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Symmetrical 372-pixel matrix sequence for stage &amp; festival arches.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-accent text-on-accent font-mono text-label-sm" data-design-text-token="label-sm">31x12 · 2ft</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">RADIAL</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary flex items-center justify-center">
+            <svg viewBox="0 0 120 80" class="w-32 h-24">
+              <circle cx="60" cy="40" r="28" fill="none" stroke="#2C2C2C" stroke-width="2" stroke-dasharray="4 4"></circle>
+              <circle cx="60" cy="40" r="18" fill="none" stroke="#B7F000" stroke-width="3" stroke-dasharray="6 4"></circle>
+              <circle cx="60" cy="40" r="8" fill="none" stroke="#F7F7F3" stroke-width="2" stroke-dasharray="3 3"></circle>
+              <circle cx="60" cy="40" r="2.5" fill="#B7F000"></circle>
+            </svg>
+          </div>
+          <h3 class="font-headline text-title-lg" data-design-text-token="title-lg">Mandala Radial 360</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Full-circle spoke mapping with 16-part radial symmetry.</p>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-gutter-xs rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container font-mono text-label-sm" data-design-text-token="label-sm">19x6 · 1ft</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">3/4 ARC</span>
+          </div>
+          <div class="aspect-[16/10] rounded bg-light-primary flex items-center justify-center">
+            <svg viewBox="0 0 120 80" class="w-32 h-24">
+              <path d="M 28 58 A 36 36 0 1 1 92 58" fill="none" stroke="#B7F000" stroke-width="3.5" stroke-dasharray="4 5" stroke-linecap="round"></path>
+              <path d="M 38 54 A 24 24 0 1 1 82 54" fill="none" stroke="#F7F7F3" stroke-width="2.5" stroke-dasharray="3 5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <h3 class="font-headline text-title-lg" data-design-text-token="title-lg">270° Halo Arc</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Compact 1-foot 3/4 arc sequence for architectural columns and signage.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Products (LKR) -->
+    <section id="shop" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Featured Hardware</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Tested in Colombo. Island-wide courier delivery with local warranty.</p>
+        </div>
+        <a href="#shop" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface underline underline-offset-4 hover:text-accent transition-colors" data-design-text-token="label-lg">Open full store</a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1dDDZ7-I2oz3KYgOVFy2guKjJWxLMo7xlcApawrQeyJ9rxpCdEbb4iE9fFCUZK90TERaUBspOqJl9qqkT5fOnPWKMgB8QzVbZiNsClTX4IVeMcNk8mbxrCOHk5TuLxP2HHWBebjK-kPKKDr81yHy33631VxYmnFI-7DNqT7LW-zV0S5v4r-xmvOlgtFwvy6DzpMTeAbIDLD3dUFW-15pv5Uzq5bpalTemrE0uCZa3GPjM-iqytIZSWtcBr3o" alt="WS2812B 16x16 LED Matrix Panel" class="w-full aspect-[4/3] object-cover rounded" data-stitch-original-src="60a4c830da577920===../../images/product_led_matrix.jpg">
+            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm" data-design-text-token="label-sm">SALE</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md" data-design-text-token="title-md">WS2812B 16x16 LED Matrix</h3>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">LKR 2,300</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="label-sm">LKR 3,000</span>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-success dark:text-accent tabular-nums" data-design-text-token="label-sm">991 in stock</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Add to Cart</button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLHzhqLAoSkDkElLE28GwvDvkRQSF6jpzRaI1QJ_0mbdz3e_ExZF9WUBhR_q5g0rqIFVg1OlSA3kN8bGnmp3Q7SHHSFFt9TOriQhr3QxUTWuUPgu6nagKk40u5Tis6YdjYYxAvwfPuX-g-eriAa-wpcT8EYNd5LPxOssm2Qz_gC4ijEgX02vqpzKrYK0BTPAhiRkZ2x7Qr5ZHGfph4QS-C62RXyVLY2uf3hGHSX6nlAyQ4GGeedQ_nfCSQDw" alt="WS2812B LED Strip 5M" class="w-full aspect-[4/3] object-cover rounded" data-stitch-original-src="e85227b3a78c8099===../../images/product_led_strip.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md" data-design-text-token="title-md">WS2812B LED Strip 5M · 300px</h3>
+            <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">LKR 2,690</span>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-success dark:text-accent" data-design-text-token="label-sm">In stock</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Add to Cart</button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAb62KZEC7fibpGkvA5on8fwOuCbEPSPJu7Rw5M4AHIHiw_uzY_e1XfIuUHhDGnV2zN3XLLUBM2rZ0PxVJs65ZWMR-RcVR0cCAqiiHwmOfEs3cFXeb4ZMsZ3tRcdmB2JQHEvAk420ANHCzzt3lokgaZhSHHofp1T4YE-4cXHmaEA8a-H5rpWSE4GsNAwXWUN-2Lnl_mbxwc8Ny4Eno2sKne482Dimb4ynW-gIKOlLFw3s77wZRTnPj2OCdBRHdLEA" alt="5V Power Adapter SMP" class="w-full aspect-[4/3] object-cover rounded" data-stitch-original-src="9336195411ab4924===../../images/product_power_supply.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md" data-design-text-token="title-md">5V SMP Power Supply (1A–60A)</h3>
+            <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">LKR 400 – 3,900</span>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">8 variants</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Select Amp</button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col justify-between gap-gutter-md p-gutter-md rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyYHPZhfGg8rUJo-coYcOHJcaLiJrwA1X19UTBqRkjLF4_sRWYRefaHKMIm_6wI5CHVd58D_G_AX6pM0IYEE46svCT8GVGiUqNyfwVHMj_w6OMWn62dAWIXkG_QFI3V8G2DNOsnRhgO0H1U8OlLDd4MFiTSCU77DxAMkBcTPwf0dg3Hq57iNpxh607CdUJaqcYE3CbE_FT5q_A-yD5tzgqz9KCvGtvqHazKiKU1Uc5pnOXqHQle6EzX-gGZw" alt="WS2811 Original IC Pixel LED 50 LED" class="w-full aspect-[4/3] object-cover rounded" data-stitch-original-src="841e7a5c031e78e2===../../images/product_pixel_led.jpg">
+            <span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm" data-design-text-token="label-sm">SALE</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-title-md" data-design-text-token="title-md">WS2811 Pixel LED · 50 LEDs</h3>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-md">LKR 1,700</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant line-through tabular-nums" data-design-text-token="label-sm">LKR 2,000</span>
+            </div>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="font-mono text-label-sm text-success dark:text-accent" data-design-text-token="label-sm">Full Copper</span>
+            <button type="button" class="px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Add to Cart</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects & Contact Split -->
+    <section id="projects" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <div class="lg:col-span-7 flex flex-col gap-gutter-md p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+        <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Recent Architectural Installation</h2>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0epKVvbZi4s3M5NOi9Ksm2aORjtogq-9xhtHS-pPEwNHD7yKvhWBt6opNdBZ-nuYtHL5SfGz7uJ16mUYIMrhQaRFdp1kWRwqhBKtry1gwZidQAWHQvGzupq8Hho9DjaoQXjmoXHaa3MxjOb_21v16RfPh1pu7n_nmM_ueM8AUQh-Po8sRQcBAnNwhnvsjQVq4pDZ5F3R_pDeeG4mqqDHwn9pQ5bBSY83priiqaFQX_tD6vmOrgzAvREJghEbXOVIBgYxy" alt="Contemporary Sri Lankan hotel pavilion with recessed linear LED lighting" class="w-full aspect-[16/9] object-cover rounded" data-stitch-original-src="c43b8efd190bc13f===../../images/project_architectural_led.jpg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <p class="font-title text-title-md" data-design-text-token="title-md">Galle Fort Boutique Pavilion</p>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">48 meters of WS2812B warm-calibrated linear control via WiFi Controller.</p>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">Colombo → Galle</span>
+        </div>
+      </div>
+
+      <div id="contact" class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low">
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">Talk to our Colombo engineering desk</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Custom LED matrix sizing, power calculation, or bulk hardware orders.</p>
+        </div>
+
+        <form class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Your Name</span>
+            <input type="text" placeholder="Dilshan Jayawardena" class="w-full px-gutter-md py-gutter-sm rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-body-md focus:border-light-primary dark:focus:border-accent focus:ring-0">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">WhatsApp / Phone</span>
+            <input type="tel" placeholder="+94 77 123 4567" class="w-full px-gutter-md py-gutter-sm rounded border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface text-body-md focus:border-light-primary dark:focus:border-accent focus:ring-0">
+          </label>
+          <button type="button" class="w-full py-gutter-sm min-h-10 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-lg transition-colors" data-design-text-token="label-lg">
+            Request Project Quote
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Public Footer -->
+  <footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low mt-section">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-lg" data-design-text-token="title-lg">CYBER TRONIC</span>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Sri Lankan creative technology &amp; programmable LED engineering studio.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg mb-1" data-design-text-token="label-lg">Tools</span>
+          <a href="#themes" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Themes Library</a>
+          <a href="#effects" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Effects Library</a>
+          <a href="#tools" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Circle Divider</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg mb-1" data-design-text-token="label-lg">Controllers</span>
+          <a href="#tools" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">WiFi Controller</a>
+          <a href="#tools" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">SD Card Controller</a>
+          <a href="#shop" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Electronics Shop</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg mb-1" data-design-text-token="label-lg">Company</span>
+          <a href="#projects" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Projects &amp; Gallery</a>
+          <a href="#contact" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">About &amp; FAQ</a>
+          <a href="#contact" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface" data-design-text-token="body-md">Contact Colombo</a>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 CYBER TRONIC. All rights reserved.</p>
+        <p class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">Powered by Lakbima DigitalOcean Lakbima Pixel Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('theme-toggle');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+      });
+    }
+  </script>
+
+
+</body></html>

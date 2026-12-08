@@ -1,0 +1,428 @@
+{
+  "entities": {
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Global CYBER TRONIC website branding, theme appearance, navigation, footer, contact info, and SEO defaults.",
+      "type": "object",
+      "properties": {
+        "companyName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "tagline": { "type": "string", "maxLength": 240 },
+        "logoUrl": { "type": "string", "maxLength": 1000 },
+        "faviconUrl": { "type": "string", "maxLength": 1000 },
+        "accentColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "maxLength": 7 },
+        "defaultThemeMode": { "type": "string", "enum": ["light", "dark"] },
+        "displayFont": { "type": "string", "maxLength": 80 },
+        "bodyFont": { "type": "string", "maxLength": 80 },
+        "telephone": { "type": "string", "maxLength": 40 },
+        "whatsapp": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 120 },
+        "address": { "type": "string", "maxLength": 300 },
+        "businessHours": { "type": "string", "maxLength": 200 },
+        "facebookUrl": { "type": "string", "maxLength": 300 },
+        "instagramUrl": { "type": "string", "maxLength": 300 },
+        "youtubeUrl": { "type": "string", "maxLength": 300 },
+        "tiktokUrl": { "type": "string", "maxLength": 300 },
+        "googleMapsUrl": { "type": "string", "maxLength": 500 },
+        "companyDescription": { "type": "string", "maxLength": 1000 },
+        "footerText": { "type": "string", "maxLength": 300 },
+        "brandingLine1": { "type": "string", "maxLength": 120 },
+        "brandingLine2": { "type": "string", "maxLength": 120 },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "ogImageUrl": { "type": "string", "maxLength": 1000 },
+        "navigation": { "type": "array" },
+        "footerLinks": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["companyName", "accentColor", "defaultThemeMode", "brandingLine1", "brandingLine2"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized admin or editor role record provisioned by Super Admin.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "pattern": "^[a-zA-Z0-9_\\-]+$", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 160 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["super_admin", "editor"] },
+        "permissions": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "CmsPage": {
+      "title": "CmsPage",
+      "description": "Dynamic public page built with the Visual Page Builder structured JSON sections.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9\\-]+$", "maxLength": 80 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 400 },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "status": { "type": "string", "enum": ["draft", "published"] },
+        "sections": { "type": "array" },
+        "updatedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "status", "sections"]
+    },
+    "Banner": {
+      "title": "Banner",
+      "description": "Graphical banner created in the Banner Creator for desktop and mobile hero slots.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "subtitle": { "type": "string", "maxLength": 400 },
+        "kicker": { "type": "string", "maxLength": 120 },
+        "ctaLabel": { "type": "string", "maxLength": 60 },
+        "ctaUrl": { "type": "string", "maxLength": 300 },
+        "secondaryCtaLabel": { "type": "string", "maxLength": 60 },
+        "secondaryCtaUrl": { "type": "string", "maxLength": 300 },
+        "desktopImage": { "type": "string", "maxLength": 350000 },
+        "mobileImage": { "type": "string", "maxLength": 350000 },
+        "bgColor": { "type": "string", "maxLength": 20 },
+        "textColor": { "type": "string", "maxLength": 20 },
+        "fontFamily": { "type": "string", "maxLength": 80 },
+        "fontSize": { "type": "number" },
+        "overlayOpacity": { "type": "number" },
+        "imagePosition": { "type": "string", "maxLength": 40 },
+        "slot": { "type": "string", "maxLength": 40 },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "slot", "published"]
+    },
+    "LedTheme": {
+      "title": "LedTheme",
+      "description": "Programmable LED theme pattern calibrated for 31x12, 19x6, or custom matrices.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "category": { "type": "string", "enum": ["Square", "Radial", "3/4 Arc", "Circular", "Custom Patterns", "Special Designs"] },
+        "dimensions": { "type": "string", "maxLength": 40 },
+        "pixelCount": { "type": "number" },
+        "description": { "type": "string", "maxLength": 600 },
+        "fileFormat": { "type": "string", "maxLength": 40 },
+        "previewMode": { "type": "string", "enum": ["matrix", "radial", "arc", "circular", "image"] },
+        "previewImage": { "type": "string", "maxLength": 350000 },
+        "isPopular": { "type": "boolean" },
+        "isNew": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "downloads": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "dimensions", "published"]
+    },
+    "LedEffect": {
+      "title": "LedEffect",
+      "description": "Animated LED pixel effect with compatibility info and live canvas preview parameters.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "category": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 600 },
+        "compatibility": { "type": "string", "maxLength": 200 },
+        "animationType": { "type": "string", "enum": ["wave", "radial_pulse", "meteor", "matrix_rain", "fire", "aurora", "strobe"] },
+        "primaryColor": { "type": "string", "maxLength": 20 },
+        "secondaryColor": { "type": "string", "maxLength": 20 },
+        "speedDefault": { "type": "number" },
+        "published": { "type": "boolean" },
+        "downloads": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "animationType", "published"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Electronics shop product priced in Sri Lankan Rupees (LKR) with stock and variations.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "category": { "type": "string", "enum": ["LED Matrix Panels", "WS2812B LED Strips", "LED Pixels", "Power Supplies", "LED Controllers", "Connectors", "Accessories"] },
+        "priceLkr": { "type": "number" },
+        "discountPriceLkr": { "type": "number" },
+        "stock": { "type": "number" },
+        "sku": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 1200 },
+        "imageUrl": { "type": "string", "maxLength": 350000 },
+        "badgeText": { "type": "string", "maxLength": 40 },
+        "variations": { "type": "array" },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "priceLkr", "stock", "published"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Managed category for products, themes, or effects.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "scope": { "type": "string", "enum": ["shop", "themes", "effects"] },
+        "slug": { "type": "string", "pattern": "^[a-z0-9\\-]+$", "maxLength": 80 },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "scope", "slug"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order submitted from the Electronics Shop in LKR.",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "maxLength": 40 },
+        "userId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "phone": { "type": "string", "minLength": 6, "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 120 },
+        "city": { "type": "string", "maxLength": 100 },
+        "address": { "type": "string", "maxLength": 400 },
+        "paymentMethod": { "type": "string", "enum": ["Cash on Delivery", "Bank Transfer", "WhatsApp Confirmation"] },
+        "items": { "type": "array" },
+        "subtotalLkr": { "type": "number" },
+        "deliveryLkr": { "type": "number" },
+        "totalLkr": { "type": "number" },
+        "status": { "type": "string", "enum": ["Pending", "Processing", "Dispatched", "Delivered", "Cancelled"] },
+        "notes": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderNumber", "userId", "customerName", "phone", "items", "totalLkr", "status"]
+    },
+    "MediaAsset": {
+      "title": "MediaAsset",
+      "description": "Media Library asset metadata and free-tier-compatible preview URI.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "kind": { "type": "string", "enum": ["image", "video", "svg", "led"] },
+        "category": { "type": "string", "maxLength": 60 },
+        "url": { "type": "string", "maxLength": 350000 },
+        "mimeType": { "type": "string", "maxLength": 80 },
+        "sizeBytes": { "type": "number" },
+        "dimensions": { "type": "string", "maxLength": 60 },
+        "uploadedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "kind", "category", "url"]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Architectural and event LED installation case study in Projects & Gallery.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "location": { "type": "string", "maxLength": 120 },
+        "category": { "type": "string", "maxLength": 80 },
+        "summary": { "type": "string", "maxLength": 800 },
+        "specs": { "type": "string", "maxLength": 300 },
+        "imageUrl": { "type": "string", "maxLength": 350000 },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "location", "published"]
+    },
+    "FaqItem": {
+      "title": "FaqItem",
+      "description": "Frequently asked question entry manageable in Admin CMS.",
+      "type": "object",
+      "properties": {
+        "question": { "type": "string", "minLength": 3, "maxLength": 300 },
+        "answer": { "type": "string", "minLength": 3, "maxLength": 2000 },
+        "category": { "type": "string", "maxLength": 60 },
+        "sortOrder": { "type": "number" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["question", "answer", "published"]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Contact inquiry or project quote submission stored for Admin review.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 120 },
+        "subject": { "type": "string", "maxLength": 160 },
+        "message": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["Unread", "Replied", "Archived"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "message", "status"]
+    },
+    "CircleConfig": {
+      "title": "CircleConfig",
+      "description": "Saved Circle Divider geometric configuration.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "parts": { "type": "number" },
+        "gapAngle": { "type": "number" },
+        "direction": { "type": "string", "enum": ["ltr", "rtl"] },
+        "startAngle": { "type": "number" },
+        "showNumbers": { "type": "boolean" },
+        "showAngles": { "type": "boolean" },
+        "showCenter": { "type": "boolean" },
+        "showBorder": { "type": "boolean" },
+        "lineThickness": { "type": "number" },
+        "lineColor": { "type": "string", "maxLength": 20 },
+        "circleSize": { "type": "number" },
+        "transparentBg": { "type": "boolean" },
+        "disabledSectors": { "type": "array" },
+        "customLabels": { "type": "object" },
+        "isPublicTemplate": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "parts", "gapAngle", "direction", "startAngle"]
+    },
+    "SdCardFile": {
+      "title": "SdCardFile",
+      "description": "SD Card Controller `.led` or `.cfg` file metadata and downloadable content.",
+      "type": "object",
+      "properties": {
+        "filename": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "category": { "type": "string", "maxLength": 60 },
+        "format": { "type": "string", "enum": [".led", ".cfg", ".bin", ".json"] },
+        "matrixSize": { "type": "string", "maxLength": 40 },
+        "description": { "type": "string", "maxLength": 400 },
+        "content": { "type": "string", "maxLength": 120000 },
+        "sizeBytes": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["filename", "category", "format", "content"]
+    },
+    "WifiProfile": {
+      "title": "WifiProfile",
+      "description": "WiFi Controller simulation and configuration preset.",
+      "type": "object",
+      "properties": {
+        "deviceName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "ssid": { "type": "string", "maxLength": 64 },
+        "ipAddress": { "type": "string", "maxLength": 45 },
+        "protocol": { "type": "string", "enum": ["Art-Net", "E1.31 sACN", "WLED UDP", "HTTP API"] },
+        "pixelCount": { "type": "number" },
+        "brightness": { "type": "number" },
+        "chipset": { "type": "string", "maxLength": 40 },
+        "fpsLimit": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["deviceName", "protocol", "pixelCount"]
+    },
+    "UserFavorite": {
+      "title": "UserFavorite",
+      "description": "User favorite LED theme or effect reference.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "itemType": { "type": "string", "enum": ["theme", "effect"] },
+        "itemId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "itemType", "itemId"]
+    },
+    "ActivityLog": {
+      "title": "ActivityLog",
+      "description": "Immutable administrative activity audit entry.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 160 },
+        "action": { "type": "string", "maxLength": 80 },
+        "module": { "type": "string", "maxLength": 80 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 400 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "action", "module", "summary"]
+    }
+  },
+  "firestore": {
+    "/siteSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Global site settings, branding, contact details, navigation, and SEO configuration."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin and editor directory managed strictly by Super Admin."
+    },
+    "/pages/{pageId}": {
+      "schema": { "$ref": "#/entities/CmsPage" },
+      "description": "CMS pages and Visual Page Builder JSON layouts."
+    },
+    "/banners/{bannerId}": {
+      "schema": { "$ref": "#/entities/Banner" },
+      "description": "Desktop and mobile banners created in the Banner Creator."
+    },
+    "/themes/{themeId}": {
+      "schema": { "$ref": "#/entities/LedTheme" },
+      "description": "LED Theme gallery entries."
+    },
+    "/effects/{effectId}": {
+      "schema": { "$ref": "#/entities/LedEffect" },
+      "description": "Effects Library entries."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Online electronics shop catalog in LKR."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Managed categories for shop, themes, and effects."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Shop customer orders."
+    },
+    "/media/{mediaId}": {
+      "schema": { "$ref": "#/entities/MediaAsset" },
+      "description": "Media library uploaded assets and previews."
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Projects and gallery installations."
+    },
+    "/faqs/{faqId}": {
+      "schema": { "$ref": "#/entities/FaqItem" },
+      "description": "FAQ items."
+    },
+    "/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "Customer contact inquiries and quote requests."
+    },
+    "/circleConfigs/{configId}": {
+      "schema": { "$ref": "#/entities/CircleConfig" },
+      "description": "Saved Circle Divider geometric configurations."
+    },
+    "/sdFiles/{fileId}": {
+      "schema": { "$ref": "#/entities/SdCardFile" },
+      "description": "SD Card Controller `.led` and `.cfg` configuration files."
+    },
+    "/wifiProfiles/{profileId}": {
+      "schema": { "$ref": "#/entities/WifiProfile" },
+      "description": "WiFi Controller simulation profiles."
+    },
+    "/users/{userId}/favorites/{favId}": {
+      "schema": { "$ref": "#/entities/UserFavorite" },
+      "description": "User favorite themes and effects isolated by userId."
+    },
+    "/activityLogs/{logId}": {
+      "schema": { "$ref": "#/entities/ActivityLog" },
+      "description": "Immutable admin audit log entries."
+    }
+  }
+}

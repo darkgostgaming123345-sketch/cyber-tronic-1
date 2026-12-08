@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER TRONIC — Admin CMS Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5dabedca4b325da3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B7F000',
+        'on-accent': '#111111',
+        'muted': '#858585',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#111111',
+        'light-on-primary': '#F7F7F3',
+        'light-secondary': '#F7F7F3',
+        'light-on-secondary': '#111111',
+        'light-surface': '#F7F7F3',
+        'light-on-surface': '#111111',
+        'light-surface-container-low': '#FFFFFF',
+        'light-surface-container': '#EEEEEA',
+        'light-surface-container-high': '#E5E5E0',
+        'light-outline': '#D4D4CE',
+        'light-outline-variant': '#E5E5E0',
+        'light-on-surface-variant': '#555552',
+        'dark-primary': '#F7F7F3',
+        'dark-on-primary': '#111111',
+        'dark-secondary': '#1A1A1A',
+        'dark-on-secondary': '#F7F7F3',
+        'dark-surface': '#111111',
+        'dark-on-surface': '#F7F7F3',
+        'dark-surface-container-low': '#191919',
+        'dark-surface-container': '#222222',
+        'dark-surface-container-high': '#2C2C2C',
+        'dark-outline': '#333333',
+        'dark-outline-variant': '#262626',
+        'dark-on-surface-variant': '#A3A39E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex">
+    <!-- CMS Sidebar -->
+    <aside class="w-64 shrink-0 border-r border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-md hidden md:flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between px-gutter-sm pt-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-7 h-7 rounded bg-light-primary dark:bg-dark-primary flex items-center justify-center">
+            <span class="w-2.5 h-2.5 rounded-sm bg-accent"></span>
+          </span>
+          <span class="font-headline text-title-md" data-design-text-token="title-md">CYBER TRONIC</span>
+        </div>
+        <span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-mono text-label-sm" data-design-text-token="label-sm">CMS</span>
+      </div>
+
+      <nav aria-label="CMS Navigation" class="flex flex-col gap-gutter-md text-body-md">
+        <div class="flex flex-col gap-1">
+          <span class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">Overview</span>
+          <a href="#dashboard" class="flex items-center gap-gutter-sm px-gutter-sm py-2 rounded bg-accent text-on-accent font-label text-label-lg" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">Website &amp; Builder</span>
+          <a href="#pages" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">web</span>
+            <span>Page Manager</span>
+          </a>
+          <a href="#builder" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">view_quilt</span>
+            <span>Visual Page Builder</span>
+          </a>
+          <a href="#banner-creator" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">draw</span>
+            <span>Banner Creator</span>
+          </a>
+          <a href="#media" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">perm_media</span>
+            <span>Media Library</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">LED &amp; Store</span>
+          <a href="#themes-mgr" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_on</span>
+            <span>Theme &amp; Effects</span>
+          </a>
+          <a href="#products-mgr" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inventory_2</span>
+            <span>Products &amp; Stock</span>
+          </a>
+          <a href="#orders" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+            <span>Orders (LKR)</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <span class="px-gutter-sm font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">System</span>
+          <a href="#seo" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+            <span>Menu, Footer &amp; SEO</span>
+          </a>
+          <a href="#users" class="flex items-center gap-gutter-sm px-gutter-sm py-1.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container" data-design-text-token="body-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span>Users, Backup &amp; Logs</span>
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main CMS Workspace -->
+    <div class="flex-1 flex flex-col">
+      <!-- Top Bar -->
+      <header class="h-16 border-b border-light-outline dark:border-dark-outline px-gutter-lg flex items-center justify-between gap-gutter-md bg-light-surface dark:bg-dark-surface">
+        <div class="flex items-center gap-gutter-sm">
+          <h1 class="font-headline text-title-lg" data-design-text-token="title-lg">Dashboard Overview</h1>
+          <span class="hidden sm:inline-flex px-2 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Storefront Online</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" type="button" aria-label="Toggle light/dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">light_mode</span>
+          </button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-lg" data-design-text-token="label-lg">+ New Page</button>
+        </div>
+      </header>
+
+      <main class="p-gutter-lg flex flex-col gap-gutter-xl max-w-[1200px]">
+
+        <!-- Top KPI Metrics -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <article class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Monthly Revenue</span>
+            <span class="font-mono text-headline-md tabular-nums" data-design-text-token="headline-md">LKR 482,900</span>
+            <span class="font-mono text-label-sm text-success dark:text-accent tabular-nums" data-design-text-token="label-sm">+14.2% vs last month</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Pending Orders</span>
+            <span class="font-mono text-headline-md tabular-nums" data-design-text-token="headline-md">18</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">6 ready for courier</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Published LED Themes</span>
+            <span class="font-mono text-headline-md tabular-nums" data-design-text-token="headline-md">124</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">31x12 &amp; 19x6 active</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Low Stock Alerts</span>
+            <span class="font-mono text-headline-md tabular-nums" data-design-text-token="headline-md">3</span>
+            <span class="self-start px-2 py-0.5 rounded-full bg-error text-on-error font-mono text-label-sm" data-design-text-token="label-sm">DC Jack: Out of stock</span>
+          </article>
+        </section>
+
+        <!-- Quick Launch Studio Tools -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <div class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg" data-design-text-token="title-lg">Visual Page Builder</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Drag-and-drop sections, columns, galleries, and buttons with live canvas preview.</p>
+            </div>
+            <button type="button" class="self-start px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Open Builder</button>
+          </div>
+
+          <div class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg" data-design-text-token="title-lg">Banner Creator</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Edit desktop &amp; mobile hero banners, typography, buttons, and image focal points.</p>
+            </div>
+            <button type="button" class="self-start px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Edit Hero Banner</button>
+          </div>
+
+          <div class="p-gutter-lg rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg" data-design-text-token="title-lg">Media Library</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-md">Organize product photography, SVG icons, installation videos, and `.led` assets.</p>
+            </div>
+            <button type="button" class="self-start px-gutter-md py-1.5 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-accent hover:text-on-accent font-label text-label-sm transition-colors" data-design-text-token="label-sm">Browse Media</button>
+          </div>
+        </section>
+
+        <!-- Recent Orders & Activity Table -->
+        <section class="rounded-md border border-light-outline dark:border-dark-outline bg-light-surface-container-low dark:bg-dark-surface-container-low overflow-hidden">
+          <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+            <h2 class="font-headline text-title-lg" data-design-text-token="title-lg">Recent Store Orders</h2>
+            <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Colombo &amp; Island-wide</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">
+                  <th class="py-3 px-gutter-lg" data-design-text-token="label-sm">Order ID</th>
+                  <th class="py-3 px-gutter-lg" data-design-text-token="label-sm">Customer</th>
+                  <th class="py-3 px-gutter-lg" data-design-text-token="label-sm">Items</th>
+                  <th class="py-3 px-gutter-lg" data-design-text-token="label-sm">Total (LKR)</th>
+                  <th class="py-3 px-gutter-lg" data-design-text-token="label-sm">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant font-body text-body-md">
+                <tr>
+                  <td class="py-3 px-gutter-lg font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">#CT-2048</td>
+                  <td class="py-3 px-gutter-lg" data-design-text-token="body-md">Nuwan Senanayake · Kandy</td>
+                  <td class="py-3 px-gutter-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">WS2812B 16x16 Matrix × 2</td>
+                  <td class="py-3 px-gutter-lg font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">LKR 4,600</td>
+                  <td class="py-3 px-gutter-lg"><span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm" data-design-text-token="label-sm">Dispatched</span></td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-gutter-lg font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">#CT-2047</td>
+                  <td class="py-3 px-gutter-lg" data-design-text-token="body-md">Kavinda Perera · Colombo 03</td>
+                  <td class="py-3 px-gutter-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">5V 30A SMP + WS2811 50 LED</td>
+                  <td class="py-3 px-gutter-lg font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">LKR 4,900</td>
+                  <td class="py-3 px-gutter-lg"><span class="px-2 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-sm" data-design-text-token="label-sm">Processing</span></td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-gutter-lg font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">#CT-2046</td>
+                  <td class="py-3 px-gutter-lg" data-design-text-token="body-md">Tharindu Silva · Galle</td>
+                  <td class="py-3 px-gutter-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">WiFi + SD Dual Controller</td>
+                  <td class="py-3 px-gutter-lg font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">LKR 4,850</td>
+                  <td class="py-3 px-gutter-lg"><span class="px-2 py-0.5 rounded-full bg-accent text-on-accent font-label text-label-sm" data-design-text-token="label-sm">Delivered</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('theme-toggle')?.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #B7F000;
+  --color-on-accent: #111111;
+  --color-muted: #858585;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --color-light-primary: #111111;
+  --color-light-on-primary: #F7F7F3;
+  --color-light-secondary: #F7F7F3;
+  --color-light-on-secondary: #111111;
+  --color-light-surface: #F7F7F3;
+  --color-light-on-surface: #111111;
+  --color-light-surface-container-low: #FFFFFF;
+  --color-light-surface-container: #EEEEEA;
+  --color-light-surface-container-high: #E5E5E0;
+  --color-light-outline: #D4D4CE;
+  --color-light-outline-variant: #E5E5E0;
+  --color-light-on-surface-variant: #555552;
+
+  --color-dark-primary: #F7F7F3;
+  --color-dark-on-primary: #111111;
+  --color-dark-secondary: #1A1A1A;
+  --color-dark-on-secondary: #F7F7F3;
+  --color-dark-surface: #111111;
+  --color-dark-on-surface: #F7F7F3;
+  --color-dark-surface-container-low: #191919;
+  --color-dark-surface-container: #222222;
+  --color-dark-surface-container-high: #2C2C2C;
+  --color-dark-outline: #333333;
+  --color-dark-outline-variant: #262626;
+  --color-dark-on-surface-variant: #A3A39E;
+
+  --font-display: "Red Hat Text", sans-serif;
+  --font-headline: "Red Hat Text", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+:root {
+  --ct-accent: #B7F000;
+  --ct-display-font: "Red Hat Text", sans-serif;
+  --ct-body-font: "Instrument Sans", sans-serif;
+}
+
+body {
+  font-family: var(--ct-body-font);
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+h1, h2, h3, .font-headline, .font-display {
+  font-family: var(--ct-display-font);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
